@@ -1,6 +1,12 @@
+<img src=docs/screenshots/app-icon.png width=120>
+
 # Mimir AI Control
 
 Multi-AI workspace, built-in fast browser, voice command router, and encrypted SSH / Tailscale Life OS hub for Android, built with Kotlin and Jetpack Compose.
+
+## Download
+
+[Download Mimir AI Control v1.0.1 APK](https://github.com/harshrajoriya7777/mimir-ai-control/releases/download/v1.0.1/Mimir-AI-Control-v1.0.1.apk)
 
 ## Features
 
@@ -13,11 +19,7 @@ Multi-AI workspace, built-in fast browser, voice command router, and encrypted S
 
 ## Screenshots
 
-| Home Dashboard | AI Chat & Ask All | Voice Command | Built-in Browser | Server Control |
-|---|---|---|---|---|
-| ![Home Dashboard](docs/screenshots/home-placeholder.png) | ![AI Chat](docs/screenshots/ai-chat-placeholder.png) | ![Voice Command](docs/screenshots/voice-placeholder.png) | ![Built-in Browser](docs/screenshots/browser-placeholder.png) | ![Server Control](docs/screenshots/server-placeholder.png) |
-
-> Replace the placeholder paths in `docs/screenshots/` with device captures when publishing releases.
+Screenshots coming soon.
 
 ## Tech Stack
 
