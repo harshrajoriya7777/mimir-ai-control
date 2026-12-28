@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_muse"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_muse_short"
+        android:shortcutLongLabel="@string/shortcut_muse_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_AI"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="ai_id" android:value="muse" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_gemini"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_gemini_short"
+        android:shortcutLongLabel="@string/shortcut_gemini_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_AI"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="ai_id" android:value="gemini" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_chatgpt"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_chatgpt_short"
+        android:shortcutLongLabel="@string/shortcut_chatgpt_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_AI"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="ai_id" android:value="chatgpt" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_hermes"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_hermes_short"
+        android:shortcutLongLabel="@string/shortcut_hermes_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_AI"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="ai_id" android:value="hermes" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_notes"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_notes_short"
+        android:shortcutLongLabel="@string/shortcut_notes_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_LIFE_OS"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="service_id" android:value="memos" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_tasks"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_tasks_short"
+        android:shortcutLongLabel="@string/shortcut_tasks_long">
+        <intent
+            android:action="dev.mimir.control.OPEN_LIFE_OS"
+            android:targetPackage="dev.mimir.control"
+            android:targetClass="dev.mimir.control.MainActivity">
+            <extra android:name="service_id" android:value="vikunja" />
+        </intent>
+    </shortcut>
+</shortcuts>

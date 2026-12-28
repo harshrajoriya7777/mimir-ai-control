@@ -1,0 +1,12 @@
+-keepattributes Signature,InnerClasses,EnclosingMethod
+-keep class com.jcraft.jsch.** { *; }
+-dontwarn com.jcraft.jsch.**
+-keep class org.bouncycastle.crypto.params.Ed25519* { *; }
+-keep class org.bouncycastle.crypto.signers.Ed25519* { *; }
+-keep class org.bouncycastle.crypto.generators.Ed25519* { *; }
+-keep class org.bouncycastle.math.ec.rfc8032.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn javax.naming.**
+-dontwarn org.newsclub.net.unix.**
+-keep class dev.mimir.control.data.model.** { *; }

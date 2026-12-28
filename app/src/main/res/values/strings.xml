@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mimir AI Control</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_ai_chat">AI Chat</string>
+    <string name="nav_add_ai">Add AI</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="search_hint">Search AI, tasks, notes&#8230;</string>
+    <string name="clear_search">Clear search</string>
+
+    <string name="section_your_ai">Your AI &amp; Accounts</string>
+    <string name="action_add_account">+ Account</string>
+    <string name="action_manage">Manage</string>
+    <string name="switch_ai_account_title">Switch AI or Account</string>
+    <string name="add_account_dialog_title">Add Another AI Account</string>
+    <string name="isolated_session_label">Isolated session</string>
+    <string name="default_session_label">Default session</string>
+    <string name="section_server_status">Server Status</string>
+    <string name="action_view_all">View all</string>
+    <string name="section_life_os">Life OS</string>
+    <string name="action_open_hub">Open hub</string>
+
+    <string name="offline_title">No verified internet connection</string>
+    <string name="offline_message">Offline or captive portal detected. Cached dashboard, templates, and local settings remain usable.</string>
+    <string name="retry_check">Retry check</string>
+    <string name="last_checked_never">Last checked: never</string>
+    <string name="last_checked_fmt">Last checked: %1$s</string>
+
+    <string name="ask_all_label">Ask All</string>
+    <string name="ask_all_hint">Ask selected AIs anything&#8230;</string>
+    <string name="context_tag">Context</string>
+    <string name="inspect_context">Inspect</string>
+    <string name="clear_context">Clear</string>
+    <string name="context_sheet_title">Conversation Context</string>
+    <string name="context_sheet_subtitle">Sent on the next API request (up to 12 most recent turns).</string>
+    <string name="clear_thread_history">Clear Thread History</string>
+    <string name="templates_label">Templates</string>
+    <string name="saved_templates_title">Saved Prompt Templates</string>
+    <string name="saved_templates_subtitle">Tap a template to fill the composer. Edit templates anytime in Settings.</string>
+
+    <string name="add_ai_title">Add AI</string>
+    <string name="add_ai_subtitle">Connect a new model</string>
+    <string name="add_ai_button">+ Add AI</string>
+    <string name="catalogue_title">Catalogue</string>
+    <string name="see_all">See all</string>
+    <string name="show_less">Show less</string>
+
+    <string name="life_os_title">Life OS Hub</string>
+    <string name="server_control_title">Server Control</string>
+    <string name="ntfy_title">Notifications &amp; ntfy</string>
+    <string name="settings_title">Settings</string>
+
+    <string name="lock_screen_title">Mimir AI Control Locked</string>
+    <string name="lock_screen_subtitle">Use your device biometric/screen lock or your Mimir PIN.</string>
+    <string name="unlock_biometrics">Unlock with Biometrics</string>
+    <string name="unlock_pin">Unlock with PIN</string>
+    <string name="forgot_pin_recovery">Forgot PIN? Recovery options</string>
+
+    <string name="shortcut_muse_short">Muse</string>
+    <string name="shortcut_muse_long">Open Muse AI</string>
+    <string name="shortcut_gemini_short">Gemini</string>
+    <string name="shortcut_gemini_long">Open Gemini</string>
+    <string name="shortcut_chatgpt_short">ChatGPT</string>
+    <string name="shortcut_chatgpt_long">Open ChatGPT</string>
+    <string name="shortcut_hermes_short">Hermes</string>
+    <string name="shortcut_hermes_long">Open Hermes Bot</string>
+    <string name="shortcut_notes_short">Notes</string>
+    <string name="shortcut_notes_long">Open Memos Notes</string>
+    <string name="shortcut_tasks_short">Tasks</string>
+    <string name="shortcut_tasks_long">Open Vikunja Tasks</string>
+
+    <string name="widget_description">Shows server reachability and quick Ask All launch</string>
+    <string name="widget_refresh">Refresh</string>
+    <string name="widget_ask_all">Ask All</string>
+    <string name="widget_deeptutor_default">DeepTutor: Connect to check</string>
+    <string name="widget_hermes_default">Hermes: Connect to check</string>
+
+    <string name="tunnel_notification_channel">Mimir SSH Tunnel</string>
+    <string name="tunnel_notification_channel_desc">Active secure SSH tunnel connection to Life OS and Hermes servers</string>
+    <string name="ntfy_service_channel">Mimir ntfy Listener</string>
+    <string name="ntfy_notification_channel">Mimir ntfy Alerts</string>
+    <string name="ntfy_notification_channel_desc">Subscribed ntfy topic notifications from your server</string>
+    <string name="download_notification_channel">Mimir Downloads</string>
+    <string name="download_notification_channel_desc">Completed files saved from AI chats and Mimir built-in browser</string>
+</resources>
